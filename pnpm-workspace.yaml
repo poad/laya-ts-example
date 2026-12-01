@@ -11,7 +11,7 @@ blockExoticSubdeps: true
 
 minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
-  - pnpm@12.23.0
+  - pnpm@12.25.1
 
   - '@solidjs/compiler@2.0.2'
   - '@solidjs/compiler-darwin-arm64@2.0.2'
@@ -21,10 +21,10 @@ minimumReleaseAgeExclude:
   - '@solidjs/compiler-wasm32-wasi@2.0.2'
   - '@solidjs/compiler-win32-x64-msvc@2.0.2'
   - '@solidjs/router@2.0.0'
-  - '@solidjs/signals@2.0.3'
+  - '@solidjs/signals@2.0.4'
   - '@solidjs/vite-plugin@3.0.1'
-  - '@solidjs/web@2.0.3'
-  - solid-js@2.0.3
+  - '@solidjs/web@2.0.4'
+  - solid-js@2.0.4
   - eslint-plugin-solid@0.20.0
 
 overrides:
