@@ -21,6 +21,7 @@ minimumReleaseAgeExclude:
 overrides:
   '@solidjs/compiler': 2.0.2
   minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  parse5@>=7.0.0 <8.1.1: ^8.1.1
   semver: '>=7'
   uuid: ^14.0.1
 
